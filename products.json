@@ -1,0 +1,37 @@
+{
+  "profile": {
+    "title": "[계정 이름]",
+    "bio": "직접 써보고 고른 해외 생활용품만 소개합니다",
+    "image": "thumbs/profile.jpg",
+    "stores": [
+      { "label": "스마트스토어", "url": "" },
+      { "label": "쿠팡 스토어", "url": "" }
+    ]
+  },
+  "products": [
+    {
+      "no": 1,
+      "name": "아크릴 피규어 진열장",
+      "benefit": "먼지 없이 컬렉션을 한눈에, 조립 5분",
+      "thumbnail": "thumbs/1.jpg",
+      "category": "인테리어",
+      "url": ""
+    },
+    {
+      "no": 2,
+      "name": "초경량 캠핑 매트",
+      "benefit": "한 손에 쥐는 크기로 접히는 자충식 매트",
+      "thumbnail": "thumbs/2.jpg",
+      "category": "캠핑",
+      "url": ""
+    },
+    {
+      "no": 3,
+      "name": "서랍형 수납함",
+      "benefit": "책상 아래 빈 공간을 3단 수납으로",
+      "thumbnail": "thumbs/3.jpg",
+      "category": "수납",
+      "url": ""
+    }
+  ]
+}
