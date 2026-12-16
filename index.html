@@ -136,7 +136,7 @@
       if (p.category) m.appendChild(el('span', 'cat', p.category));
       m.appendChild(el('h2', 'name', p.name));
       if (p.benefit) m.appendChild(el('p', 'benefit', p.benefit));
-      m.appendChild(linkBtn('최저가 상세보기', p.url, 'btn-primary'));
+      m.appendChild(linkBtn('상세보기', p.url, 'btn-primary'));
       li.appendChild(m); list.appendChild(li);
     });
     if (!shown.length) list.appendChild(el('li', 'empty', '찾는 상품이 없어요. 번호를 다시 확인해 주세요.'));

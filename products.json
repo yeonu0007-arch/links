@@ -1,37 +1,43 @@
 {
   "profile": {
     "title": "국경 없는 장바구니",
-    "bio": "직접 써보고 고른 해외 생활용품만 소개합니다",
+    "bio": "🚢바다 건너 오는 인기템 🛒 일본·중국 구매대행✈️, 기다린 만큼 설레요",
     "image": "thumbs/profile.jpg",
     "stores": [
-      { "label": "스마트스토어", "url": "" },
-      { "label": "쿠팡 스토어", "url": "" }
+      {
+        "label": "스마트스토어",
+        "url": ""
+      },
+      {
+        "label": "쿠팡 스토어",
+        "url": "https://shop.coupang.com/yeonu07"
+      }
     ]
   },
   "products": [
     {
       "no": 1,
-      "name": "아크릴 피규어 진열장",
-      "benefit": "먼지 없이 컬렉션을 한눈에, 조립 5분",
+      "name": "자석 투명 양치컵 칫솔꽂이 세트",
+      "benefit": "자석으로 벽에 거꾸로 걸어두는 투명 양치컵 (Blue·Red·Purple 선택)",
       "thumbnail": "thumbs/1.jpg",
-      "category": "인테리어",
-      "url": ""
+      "category": "욕실",
+      "url": "https://www.coupang.com/vp/products/9668660012?vendorItemId=96495833600"
     },
     {
       "no": 2,
-      "name": "초경량 캠핑 매트",
-      "benefit": "한 손에 쥐는 크기로 접히는 자충식 매트",
-      "thumbnail": "thumbs/2.jpg",
-      "category": "캠핑",
-      "url": ""
+      "name": "자석 투명 양치컵 (Yellow)",
+      "benefit": "자석으로 벽에 거꾸로 걸어두는 투명 양치컵, 옐로우",
+      "thumbnail": "",
+      "category": "욕실",
+      "url": "https://www.coupang.com/vp/products/9877159470?vendorItemId=96495834714"
     },
     {
       "no": 3,
-      "name": "서랍형 수납함",
-      "benefit": "책상 아래 빈 공간을 3단 수납으로",
+      "name": "손잡이형 쌀 씻기 체망",
+      "benefit": "손잡이를 잡고 쌀을 헹구는 휴대용 체망 세척기",
       "thumbnail": "thumbs/3.jpg",
-      "category": "수납",
-      "url": ""
+      "category": "주방",
+      "url": "https://www.coupang.com/vp/products/9877141288?vendorItemId=96495770729"
     }
   ]
 }
