@@ -10,7 +10,8 @@
       },
       {
         "label": "쿠팡 스토어",
-        "url": "https://link.coupang.com/re/SHOPPAGESHAREVID?pageKey=A01837601&lptag=A01837601&sourceType2=brandstore_share&title=%EA%B5%AD%EA%B2%BD%20%EC%97%86%EB%8A%94%20%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88&destUrl=https%3A%2F%2Fshop.coupang.com%2Fvid%2FA01837601%3Fsource%3Dbrandstore_share"
+        "url": "https://shop.coupang.com/vid/A01837601?source=brandstore_share",
+        "desc": "쿠팡에 등록된 전체 상품을 한곳에서 둘러봐요"
       }
     ]
   },
