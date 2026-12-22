@@ -247,6 +247,62 @@
       "thumbnail": "thumbs/29.jpg",
       "category": "생활",
       "url": "https://www.coupang.com/vp/products/9771994709?vendorItemId=96510493694"
+    },
+    {
+      "no": 30,
+      "name": "다용도 주방 가위",
+      "benefit": "파·양파를 한 번에 잘게 다지는 가위",
+      "thumbnail": "thumbs/30.jpg",
+      "category": "주방",
+      "url": "https://www.coupang.com/vp/products/7843008853?vendorItemId=96513477666"
+    },
+    {
+      "no": 31,
+      "name": "파우더 셰이커 체",
+      "benefit": "막대를 눌러 가루를 뿌리는 스테인리스 체",
+      "thumbnail": "thumbs/31.jpg",
+      "category": "주방",
+      "url": "https://www.coupang.com/vp/products/9883182919?vendorItemId=96513477863"
+    },
+    {
+      "no": 32,
+      "name": "침대 시트 터커",
+      "benefit": "매트리스 틈에 시트를 밀어 넣는 패들",
+      "thumbnail": "thumbs/32.jpg",
+      "category": "생활",
+      "url": "https://www.coupang.com/vp/products/9883182889?vendorItemId=96513477565"
+    },
+    {
+      "no": 33,
+      "name": "360도 회전 방석",
+      "benefit": "차 시트 위에 올려 앉은 채 돌리는 방석",
+      "thumbnail": "thumbs/33.jpg",
+      "category": "차량",
+      "url": "https://www.coupang.com/vp/products/9883182912?vendorItemId=96513477652"
+    },
+    {
+      "no": 34,
+      "name": "2단 슬라이딩 정리함",
+      "benefit": "싱크대 아래에 두는 2단 철제 정리함",
+      "thumbnail": "thumbs/34.jpg",
+      "category": "주방",
+      "url": "https://www.coupang.com/vp/products/9883182872?vendorItemId=96513477545"
+    },
+    {
+      "no": 35,
+      "name": "컵홀더 확장기",
+      "benefit": "컵홀더에 끼워 컵 크기에 맞추는 어댑터",
+      "thumbnail": "thumbs/35.jpg",
+      "category": "차량",
+      "url": "https://www.coupang.com/vp/products/9714304873?vendorItemId=96513477597"
+    },
+    {
+      "no": 36,
+      "name": "세라믹 과일 세척 볼",
+      "benefit": "옆 배수구가 있는 세라믹 세척 볼",
+      "thumbnail": "thumbs/36.jpg",
+      "category": "주방",
+      "url": "https://www.coupang.com/vp/products/9883182940?vendorItemId=96513477933"
     }
   ]
 }
